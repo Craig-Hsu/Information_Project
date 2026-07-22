@@ -1,2 +1,2 @@
 Hello GitHub!
-test 123
+Git is awesome!

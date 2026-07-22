@@ -1,0 +1,1 @@
+print("Python 安裝成功！")
